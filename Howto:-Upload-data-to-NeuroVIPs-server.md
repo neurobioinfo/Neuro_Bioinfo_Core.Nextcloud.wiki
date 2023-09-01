@@ -18,6 +18,8 @@ Note that this is just a redirection address; the actual server lives on the Dig
 
 ![nextcloud howto1-optimized](https://github.com/neurobioinfo/NeuroVIPs/assets/35270039/0fbc80dc-4b27-4bca-be7d-98aa554f450a)
 
+**__NOTE: there might be a delay of one to several hours after copying data to the transfer_tmp folder on beluga before it appears in full on the NeuroVIPs server. For very large datasets (>1TB) this delay can be a day or more__**
+
 ## From your local machine
 1. Log into [the NeuroVIPs server](https://neurobioinfo.github.io/NeuroVIPs/) and click the "Files" icon on the top-left
 
