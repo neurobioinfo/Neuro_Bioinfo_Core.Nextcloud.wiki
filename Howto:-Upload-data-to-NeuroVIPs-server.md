@@ -9,6 +9,8 @@ Note that this is just a redirection address; the actual server lives on the Dig
 > connect to beluga by your preferred method (filezilla, globus, terminal command-line, etc.)
 > > if the folder doesn't already exist, please ask the Neuro Bioinfo Core to create it for you
 
+&nbsp;&nbsp;&nbsp;&nbsp;**__Wait until tomorrow morning before going to the next step. The data has to migrate behind the scenes__**
+
 2. Log into [the NeuroVIPs server](https://neurobioinfo.github.io/NeuroVIPs/) and click the "Files" icon on the top-left 
 
 3. Navigate to the folder that ends with "HPC Incoming"
