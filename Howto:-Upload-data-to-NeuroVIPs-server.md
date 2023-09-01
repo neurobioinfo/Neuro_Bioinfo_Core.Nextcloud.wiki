@@ -18,8 +18,9 @@ This option is most appropriate for larger datasets, in particular those which a
 
 3. Navigate to the folder that ends with "HPC Incoming"
 
-4. Select all contents to be copied and choose "move or copy" from the "...Actions" menu    
+4. Select all contents to be copied and choose "move or copy" from the "...Actions" menu
 
+5. Click the house icon to navigate to the top level. Then choose your group folder (i.e. the one without "HPC Incoming" in the name) and optional sub-folder and move or copy.
 
 ![nextcloud howto1-optimized](https://github.com/neurobioinfo/NeuroVIPs/assets/35270039/0fbc80dc-4b27-4bca-be7d-98aa554f450a)
 
