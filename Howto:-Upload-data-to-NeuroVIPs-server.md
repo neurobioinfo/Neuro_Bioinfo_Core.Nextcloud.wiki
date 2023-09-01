@@ -5,6 +5,9 @@ Note that this is just a redirection address; the actual server lives on the Dig
 # Moving data onto NeuroVIPs server
 
 ## From Digital Alliance HPC:
+
+This option is most appropriate for larger datasets, in particular those which are already stored on some HPC server hosted by the Digital Alliance
+
 1. Copy data to your group's folder in /lustre04/scratch/spiegelm/NeuroVIPs/transfer_tmp on beluga
 > connect to beluga by your preferred method (filezilla, globus, terminal command-line, etc.)
 > > if the folder doesn't already exist, please ask the Neuro Bioinfo Core to create it for you
@@ -21,6 +24,9 @@ Note that this is just a redirection address; the actual server lives on the Dig
 ![nextcloud howto1-optimized](https://github.com/neurobioinfo/NeuroVIPs/assets/35270039/0fbc80dc-4b27-4bca-be7d-98aa554f450a)
 
 ## From your local machine
+
+This option is most appropriate for smaller datasets, usually hosted on your local machine or an external drive
+
 1. Log into [the NeuroVIPs server](https://neurobioinfo.github.io/NeuroVIPs/) and click the "Files" icon on the top-left
 
 2. Navigate to your group's data folder (hint: name most likely will be "[PI's last name]Lab")
