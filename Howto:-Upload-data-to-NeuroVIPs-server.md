@@ -25,16 +25,14 @@ This option is most appropriate for larger datasets, in particular those which a
 > connect to beluga by your preferred method (filezilla, globus, terminal command-line, etc.)
 > > if the folder doesn't already exist, please ask the Neuro Bioinfo Core to create it for you
 
-&nbsp;&nbsp;&nbsp;&nbsp;**__Wait until tomorrow morning before going to the next step. The data has to migrate behind the scenes__**
+&nbsp;&nbsp;&nbsp;&nbsp;**__Wait at least 6 hours before going to the next step. The data has to migrate behind the scenes__**
 
 2. Log into [the NeuroVIPs server](https://neurobioinfo.github.io/NeuroVIPs/) and click the "Files" icon on the top-left 
 
-3. Navigate to the folder that ends with "HPC Incoming"
+3. Navigate to your group's data folder (name will be something like "[PI's last name]Lab")
 
-# NOTE: the rest of this section will probably be removed. We will be stress-testing the use of the "... HPC Incoming" folders as main data storage areas. For now just ignore steps 4-5 and the video in this section
+4. If the transfer has completed successfully, all the folders you copied in step 1 should be there.
 
-4. Select all contents to be copied and choose "move or copy" from the "...Actions" menu
-
-5. Click the house icon to navigate to the top level. Then choose your group folder (i.e. the one without "HPC Incoming" in the name) and optional sub-folder and move or copy.
-
-![nextcloud howto1-optimized](https://github.com/neurobioinfo/NeuroVIPs/assets/35270039/0fbc80dc-4b27-4bca-be7d-98aa554f450a)
+5. If your data does not appear where it should
+* try again in a few hours (especially if there is a large data transfer underway)
+* contact the NeuroBioinfo Core at neurobioinfo@mcgill.ca for support
