@@ -1,7 +1,3 @@
-# NeuroVIPs.data-storage
-Web frontend Nextcloud server for NeuroVIPs object storage
-Note that this is just a redirection address; the actual server lives on the Digital Alliance's Arbutus cloud server.
-
 # Moving data onto NeuroVIPs server
 
 ## From your local machine
@@ -21,7 +17,7 @@ This option is most appropriate for smaller datasets, usually hosted on your loc
 
 This option is most appropriate for larger datasets, in particular those which are already stored on some HPC server hosted by the Digital Alliance
 
-1. Copy data to your group's folder in /lustre04/scratch/spiegelm/NeuroVIPs/transfer_tmp on beluga
+1. Copy data to your group's folder in /lustre04/scratch/spiegelm/NeuroVIPs/transfer_tmp on beluga.computecanada.ca
 > connect to beluga by your preferred method (filezilla, globus, terminal command-line, etc.)
 > > if the folder doesn't already exist, please ask the Neuro Bioinfo Core to create it for you
 
