@@ -12,7 +12,7 @@ See the [official Nextcloud documentation](https://docs.nextcloud.com/server/lat
 
 **Note: we have not implemented all features from the above link. For example, we do not support using Nextcloud as an email client, nor do we support multi-factor authentication at this time.**
 
-Click here for [more detailed instructions on how to move your research data onto the NeuroVIPs Nextcloud server](../wiki/Howto:-Upload-data-to-the-NeuroVIPs-Nextcloud-server)
+Click here for [more detailed instructions on how to move your research data onto the NeuroVIPs Nextcloud server](https://github.com/neurobioinfo/NeuroVIPs/wiki/Howto:-Upload-data-to-the-NeuroVIPs-Nextcloud-server)
 
 ## Back end: Digital Research Alliance of Canada (DRAC) cloud infrastructure
 Behind the scenes, the Nextcloud server provides a bridge to a large cloud storage resource allocated to the Neuro Bioinfo Core by the DRAC. This cloud storage, very similar in structure to Amazon's Simple Storage Service (AWS S3), is managed and operated entirely by the Neuro Bioinfo Core. 
