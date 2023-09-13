@@ -8,7 +8,7 @@ The NeuroVIPs platform applies this principle to key data for each participating
 (![external_storage_folder icon](https://github.com/neurobioinfo/NeuroVIPs/assets/35270039/6f51436c-75b1-49f0-9aae-25e02a51a69e))  
 * Within that parent folder, data to be backed up will be the entire contents of the sub-folder named "raw.data". Only data in this folder will be backed up  
 * Users are on their honour to put only essential raw data in this folder. We may occasionally audit the space to ensure this practise is being respected.  
-* [best practices for folder structure](wiki page not yet created)
+* Please consult our [best practices for folder structure](https://github.com/neurobioinfo/NeuroVIPs/wiki/Best-Practices-for-Data-Storage)
 
 # How it works
 * On scheduled intervals, server admins will create a second copy of all data contained in each group's [PIname]/raw.data folder.
