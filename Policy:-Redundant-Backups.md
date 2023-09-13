@@ -1,24 +1,23 @@
-# Redundant Backups of Key Raw Data
-## Purpose/Principle
+# Purpose/Principle
 Best practice for archiving of essential data is that it should exist in multiple independent copies.  This is meant to serve as a hedge against accidental deletion (human error) or equipment failure.  
-Our goal is that this principle be applied to key data stored on the NeuroVIPs platform.
+The NeuroVIPs platform applies this principle to key data for each participating research group.
 
-## Requirements and Limitations
+# Requirements and Limitations
 **__This backup policy is indended to be applied to raw data only__**. Any files which can be re-generated are not meant to be included.  
-Data to be backed up must be contained within your group's main folder, i.e. the one named [PIname]Lab, with a folder-and-arrow icon 
+* Data to be backed up must be contained within your group's main folder, i.e. the one named [PIname]Lab, with a folder-and-arrow icon 
 (![external_storage_folder icon](https://github.com/neurobioinfo/NeuroVIPs/assets/35270039/6f51436c-75b1-49f0-9aae-25e02a51a69e))  
-Within that parent folder, data to be backed up will be the entire contents of the sub-folder named "raw.data". Only data in this folder will be backed up  
-Users are on their honour to put only essential raw data in this folder. We may occasionally audit the space to ensure this practise is being respected.  
-[best practices for folder structure](wiki page not yet created)
+* Within that parent folder, data to be backed up will be the entire contents of the sub-folder named "raw.data". Only data in this folder will be backed up  
+* Users are on their honour to put only essential raw data in this folder. We may occasionally audit the space to ensure this practise is being respected.  
+* [best practices for folder structure](wiki page not yet created)
 
-## How it works
+# How it works
 * On scheduled intervals, server admins will create a second copy of all data contained in each group's [PIname]/raw.data folder.
 * This copy will also be in a space on the NeuroVIPs Nextcloud server, however it will only be visible only server admins.
 
-## Restoring Accidentally Deleted Data
+# Restoring Accidentally Deleted Data
 * First, always look in your nextcloud trash folder; smaller and/or just-deleted files will often be retained there and can be restored without administrator action
 * If you cannot restore the data yourself from the trash, please send a message to neurobioinfo@mcgill.ca including whenever possible the full directory path to the data to be restored.
 
-## Disclaimer
+# Disclaimer
 This backup policy will be in place until we approach the ultimate limits of our storage capacity (350TB for 2023, 400TB for 2024, 500TB for 2025).  
 Should we ever reach the point where ongoing backups will hamper our ability to host new data, this backup policy may be changed.
