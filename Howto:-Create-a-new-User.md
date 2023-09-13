@@ -8,3 +8,6 @@ Group admins can easily create new users for their groups on Nextcloud via the f
 * You will have to set an initial password for new users. The user can later change the password to one of their choosing
 
 ![nextcloud howto3-optimized](https://github.com/neurobioinfo/NeuroVIPs/assets/35270039/603796bf-4d91-4d00-b968-3cb4d13fb346)
+
+# Create a new Group
+Only system admins can create new groups. If you would like to create another, please contact neurobioinfo@mcgill.ca to discuss your needs.
