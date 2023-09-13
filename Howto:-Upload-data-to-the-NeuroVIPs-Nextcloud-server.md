@@ -23,6 +23,8 @@ This option is most appropriate for larger datasets, in particular those which a
 
 &nbsp;&nbsp;&nbsp;&nbsp;**__Wait at least 6 hours before going to the next step. The data has to migrate behind the scenes__**
 
+&nbsp;&nbsp;&nbsp;&nbsp;**__If you want to move in more than 5TB of data at a time, please contact neurobioinfo@mcgill.ca to co-ordinate before you begin__**
+
 2. Log into [the NeuroVIPs server](https://neurobioinfo.github.io/NeuroVIPs/) and click the "Files" icon on the top-left 
 
 3. Navigate to your group's data folder (name will be something like "[PI's last name]Lab")
@@ -32,3 +34,5 @@ This option is most appropriate for larger datasets, in particular those which a
 5. If your data does not appear where it should
 * try again in a few hours (especially if there is a large data transfer underway)
 * contact the NeuroBioinfo Core at neurobioinfo@mcgill.ca for support
+
+### 
