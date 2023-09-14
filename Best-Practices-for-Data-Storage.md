@@ -41,6 +41,8 @@ Practices to avoid include:
 # Common Considerations
 * Data compression should be used whenever possible to save space. In particular, large plain-text formats such as fastq should be compressed with a utility like gzip.
 * Large collections of small files should be packaged whenever possible into archive formats such as tar/dar or zip.  
+* Data stored on this platform is not intended to be accessed frequently. Consider using a resource like DRAC server /project space for files that your group will re-use often.
+* Sharing files with external users via this platform is possible, but not optimal for large datasets. If you wish to share large amounts of data to a user outside this platform, please contact neurobioinfo@mcgill.ca for assistance.
 
 # Additional Resources
 <https://alliancecan.ca/sites/default/files/2022-05/Portage_Webinar_2020Sept16_SomeRDMBestPractices.pdf>  
