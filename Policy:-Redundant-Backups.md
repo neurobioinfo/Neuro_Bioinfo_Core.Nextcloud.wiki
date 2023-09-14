@@ -1,5 +1,6 @@
 # Purpose/Principle
-Best practice for archiving of essential data is that it should exist in multiple independent copies.  This is meant to serve as a hedge against accidental deletion (human error) or equipment failure.  
+Best practice for archiving of essential data is that it should exist in multiple independent copies.  
+This is meant to serve as a hedge against accidental deletion (human error) or equipment failure.  
 The NeuroVIPs platform applies this principle to key data for each participating research group.
 
 # Requirements and Limitations
