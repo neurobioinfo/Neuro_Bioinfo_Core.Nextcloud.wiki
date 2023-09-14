@@ -4,7 +4,8 @@ This is meant to serve as a hedge against accidental deletion (human error) or e
 The NeuroVIPs platform applies this principle to key data for each participating research group.
 
 # Requirements and Limitations
-**__This backup policy is indended to be applied to raw data only__**. Any files which can be re-generated are not meant to be included.  
+### This backup policy is indended to be applied to raw data only.  
+Any files which can be re-generated are not meant to be included.  
 * Data to be backed up must be contained within your group's main folder, i.e. the one named [PIname]Lab, with a folder-and-arrow icon 
 (<img src="https://github.com/neurobioinfo/NeuroVIPs/assets/35270039/6f51436c-75b1-49f0-9aae-25e02a51a69e" width=25>)  
 * Within that parent folder, data to be backed up will be the entire contents of the sub-folder named "raw.data". Only data in this folder will be backed up  
