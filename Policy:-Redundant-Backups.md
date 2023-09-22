@@ -14,11 +14,11 @@ Any files which can be re-generated are not meant to be included.
 
 # How it works
 * On scheduled intervals, server admins will create a second copy of all data contained in each group's [PIname]/raw.data folder.
-* This copy will also be in a space on the NeuroVIPs Nextcloud server, however it will only be visible only server admins.
+* This copy will reside in a separate s3 bucket owned by the NeuroVIPs project. It will be accessible only to Neurobioinfo Core group staff.
 
 # Restoring Accidentally Deleted Data
 * First, always look in your nextcloud trash folder; smaller and/or just-deleted files will often be retained there and can be restored without administrator action
-* If you cannot restore the data yourself from the trash, please send a message to neurobioinfo@mcgill.ca including whenever possible the full directory path to the data to be restored.
+* If you cannot restore the data yourself from the trash, please send a message to neurobioinfo@mcgill.ca including whenever possible the full directory path(s) of the data to be restored.
 
 # Disclaimer
 This backup policy will be in place until we approach the ultimate limits of our storage capacity (350TB for 2023, 400TB for 2024, 500TB for 2025).  
