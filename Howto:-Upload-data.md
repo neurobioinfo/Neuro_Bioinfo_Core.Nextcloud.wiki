@@ -1,17 +1,17 @@
-# Moving data onto NeuroVIPs server
+# Moving data onto Neuro_Bioinfo_Core Nextcloud server
 
 ## From your local machine
 
 This option is most appropriate for smaller datasets, usually hosted on your local machine or an external drive
 
-1. Log into [the NeuroVIPs server](https://neurobioinfo.github.io/NeuroVIPs/) and click the "Files" icon on the top-left
+1. Log into [the Neuro_Bioinfo_Core server](https://neurobioinfo.github.io/Neuro_Bioinfo_Core.Nextcloud) and click the "Files" icon on the top-left
 
 2. Navigate to your group's data folder (hint: name most likely will be "[PI's last name]Lab")
 
 3. Click on the "+" button and choose "Upload file"
 > Create local folders as needed to organize your data
 
-![nextcloud howto2-optimized](https://github.com/neurobioinfo/NeuroVIPs/assets/35270039/b06522fc-beb5-493a-9dd4-83e148de8919)
+![nextcloud howto2-optimized](https://github.com/neurobioinfo/Neuro_Bioinfo_Core/assets/35270039/b06522fc-beb5-493a-9dd4-83e148de8919)
 
 ## From Digital Alliance HPC:
 
@@ -25,7 +25,7 @@ This option is most appropriate for larger datasets, in particular those which a
 
 &nbsp;&nbsp;&nbsp;&nbsp;**__If you want to move in more than 5TB of data at a time, please contact neurobioinfo@mcgill.ca to co-ordinate before you begin__**
 
-2. Log into [the NeuroVIPs server](https://neurobioinfo.github.io/NeuroVIPs/) and click the "Files" icon on the top-left 
+2. Log into [the Neuro_Bioinfo_Core Nextcloud server](https://neurobioinfo.github.io/Neuro_Bioinfo_Core.Nextcloud) and click the "Files" icon on the top-left 
 
 3. Navigate to your group's data folder (name will be something like "[PI's last name]Lab")
 
