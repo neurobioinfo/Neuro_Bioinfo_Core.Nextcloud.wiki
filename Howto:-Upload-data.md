@@ -4,7 +4,7 @@
 
 This option is most appropriate for smaller datasets, usually hosted on your local machine or an external drive
 
-1. Log into [the Neuro_Bioinfo_Core server](https://neurobioinfo.github.io/Neuro_Bioinfo_Core.Nextcloud) and click the "Files" icon on the top-left
+1. Log into [the Neuro_Bioinfo_Core Nextcloud server](https://neurobioinfo.github.io/Neuro_Bioinfo_Core.Nextcloud) and click the "Files" icon on the top-left
 
 2. Navigate to your group's data folder (hint: name most likely will be "[PI's last name]Lab")
 
