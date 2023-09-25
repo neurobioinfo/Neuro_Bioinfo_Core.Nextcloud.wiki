@@ -16,7 +16,7 @@ Common raw data file types include: fastq/bam/cram (for sequence data), jpg/idat
 
 # Secondary and Tertiary Data: Analyzed
 These are the data generated from computationally-intensive analyses of your primary data.  
-Users should apply discretion when deciding whether or not to store non-primary data on the NeuroVIPs platform.  
+Users should apply discretion when deciding whether or not to store non-primary data on the Neuro_Bioinfo_Core storage platform.  
 &nbsp;  
 Reasons to store non-primary data include:  
 * It is the product of very large amounts of computation and would be very costly/time-consuming to replace. (e.g. joint-called vcf for a large cohort).  
