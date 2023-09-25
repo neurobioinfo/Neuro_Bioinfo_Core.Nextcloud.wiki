@@ -11,7 +11,7 @@ This option is most appropriate for smaller datasets, usually hosted on your loc
 3. Click on the "+" button and choose "Upload file"
 > Create local folders as needed to organize your data
 
-![nextcloud howto2-optimized](https://github.com/neurobioinfo/Neuro_Bioinfo_Core/assets/35270039/b06522fc-beb5-493a-9dd4-83e148de8919)
+![nextcloud howto2-optimized](https://github.com/neurobioinfo/NeuroVIPs/assets/35270039/b06522fc-beb5-493a-9dd4-83e148de8919)
 
 ## From Digital Alliance HPC:
 
