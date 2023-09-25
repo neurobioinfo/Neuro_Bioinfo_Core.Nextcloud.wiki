@@ -10,7 +10,7 @@ This storage platform is intended for:
 ## Front end: Nextcloud server
 We have mounted a Nextcloud server as the portal for Neuro PIs to manage their data. Nextcloud is an open-source data sharing platform similar to Dropbox.
 
-Click here to access the [Neuro_Bioinfo_Core Nextcloud server](https://neurobioinfo.github.io/NeuroVIPs)
+Click here to access the [Neuro_Bioinfo_Core Nextcloud server](https://neurobioinfo.github.io/Neuro_Bioinfo_Core.Nextcloud)
 
 See the [official Nextcloud documentation](https://docs.nextcloud.com/server/latest/user_manual/en/webinterface.html) for general instructions on how to use the Nextcloud web interface.  
 
