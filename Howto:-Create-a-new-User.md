@@ -1,4 +1,4 @@
-# Create a new User on NeuroVIPs Nextcloud
+# Create a new User on Neuro_Bioinfo_Core Nextcloud
 
 Group admins can easily create new users for their groups on Nextcloud via the following steps:
 1. Click on your user icon in the top-right of the screen and select "Users" from the drop-menu
