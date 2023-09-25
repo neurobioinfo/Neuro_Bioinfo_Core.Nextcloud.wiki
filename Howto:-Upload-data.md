@@ -31,8 +31,8 @@ This option is most appropriate for larger datasets, in particular those which a
 
 4. If the transfer has completed successfully, all the folders you copied in step 1 should be there.
 
-5. If your data does not appear where it should
-* try again in a few hours (especially if there is a large data transfer underway)
-* contact the NeuroBioinfo Core at neurobioinfo@mcgill.ca for support
+5. If your data does not appear where it should  
+&nbsp;&nbsp;&nbsp;&nbsp;- *Try again in a few hours (especially if there is a large data transfer underway)*  
+&nbsp;&nbsp;&nbsp;&nbsp;- *Contact the NeuroBioinfo Core at neurobioinfo@mcgill.ca for support*
 
 ### 
