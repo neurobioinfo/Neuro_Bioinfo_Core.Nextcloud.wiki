@@ -1,0 +1,5 @@
+[Welcome to the Neuro_Bioinfo_Core Nextcloud wiki!](https://github.com/neurobioinfo/Neuro_Bioinfo_Core.Nextcloud/wiki)  
+[Getting Started](https://github.com/neurobioinfo/Neuro_Bioinfo_Core.Nextcloud/wiki/Getting-Started)  
+[Uploading Data](https://github.com/neurobioinfo/Neuro_Bioinfo_Core.Nextcloud/wiki/Howto:-Upload-data)  
+[Policy: Redundant Backups](https://github.com/neurobioinfo/Neuro_Bioinfo_Core.Nextcloud/wiki/Policy:-Redundant-Backups)
+[Best Practises](https://github.com/neurobioinfo/Neuro_Bioinfo_Core.Nextcloud/wiki/Best-Practices-for-Data-Storage)
