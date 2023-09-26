@@ -12,7 +12,7 @@ Any files which can be re-generated are not meant to be included.
 * Users are on their honour to put only essential raw data in this folder. We may occasionally audit the space to ensure this practise is being respected  
 * Please consult our [best practices for data storage](https://github.com/neurobioinfo/Neuro_Bioinfo_Core.Nextcloud/wiki/Best-Practices-for-Data-Storage)
 
-# How it works
+# How it Works
 * On scheduled intervals, server admins will create a second copy of all data contained in each group's [PIname]/raw.data folder.
 * This copy will reside in a separate s3 bucket owned by the Neuro_Bioinfo_Core storage project. It will be accessible only to Neuro Bioinfo Core staff.
 
