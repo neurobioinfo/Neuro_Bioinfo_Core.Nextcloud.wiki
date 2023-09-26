@@ -18,8 +18,8 @@ This option is most appropriate for smaller datasets, usually hosted on your loc
 This option is most appropriate for larger datasets, in particular those which are already stored on some HPC server hosted by the Digital Alliance
 
 1. Copy data to your group's folder in /lustre04/scratch/spiegelm/NeuroVIPs/transfer_tmp on beluga.computecanada.ca
-> connect to beluga by your preferred method (filezilla, globus, terminal command-line, etc.)
-> > if the folder doesn't already exist, please ask the Neuro Bioinfo Core to create it for you
+> Connect to beluga by your preferred method (filezilla, globus, terminal command-line, etc.)
+> > If a folder for your group doesn't already exist, please ask the Neuro Bioinfo Core to create it for you
 
 &nbsp;&nbsp;&nbsp;&nbsp;**__Wait at least 6 hours before going to the next step. The data has to migrate behind the scenes__**
 
