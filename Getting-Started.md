@@ -6,10 +6,10 @@ If you are a PI and wish to begin storing your data on the Neuro_Bioinfo_Core st
 2. You will be notified as soon as your group has been created, and given the initial username and password for your group admin user.
 > You can change this password after your first login
 3. Optionally, we can create any number of additional users when we create your group. For each additional user you will need to provide us:  
-* the user's full name  
-* the user's email address  
-* whether any storage quotas should be applied to this user (default: no)
-* whether or not the user should have group admin privileges (default: no)  
+* The user's full name  
+* The user's email address  
+* Whether any storage quotas should be applied to this user (default: no)
+* Whether or not the user should have group admin privileges (default: no)  
 &nbsp;  
 Alternately, you can create your own users following the instructions below.
 
