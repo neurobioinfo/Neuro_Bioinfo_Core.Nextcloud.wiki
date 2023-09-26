@@ -1,4 +1,4 @@
-# Moving data onto Neuro_Bioinfo_Core Nextcloud server
+# Moving Data onto Neuro_Bioinfo_Core Nextcloud Server
 
 ## From your local machine
 
