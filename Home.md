@@ -1,7 +1,7 @@
 # Welcome to the Neuro_Bioinfo_Core Nextcloud Server Wiki!
 
 ## Neuro_Bioinfo_Core data storage platform
-As part of the NeuroVIPs project, the Neuro Bioinfo Core group is offering a platform for all Neuro PIs who wish to store their sequencing data.  
+As part of the NeuroVIP project, the Neuro Bioinfo Core group is offering a platform for all Neuro PIs who wish to store their sequencing data.  
 &nbsp;  
 This storage platform is intended for:
 * Long-term storage of large amounts of data, especially raw data
