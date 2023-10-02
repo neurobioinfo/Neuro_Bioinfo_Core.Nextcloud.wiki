@@ -45,5 +45,5 @@ Practices to avoid include:
 * Sharing files with external users via this platform is possible, but not optimal for large datasets. If you wish to share large amounts of data to a user outside this platform, please contact neurobioinfo@mcgill.ca for assistance.
 
 # Additional Resources
-Digital Research Alliance of Canada - Data Management Best Practices: <https://alliancecan.ca/sites/default/files/2022-05/Portage_Webinar_2020Sept16_SomeRDMBestPractices.pdf>  
-Digital Research Alliance of Canada - Building Documentation and Metadata: <https://alliancecan.ca/sites/default/files/2022-05/Portage_Webinar_2020Sept29_BeginningWithTheEndInMind.pdf>
+[Digital Research Alliance of Canada - Data Management Best Practices](https://alliancecan.ca/sites/default/files/2022-05/Portage_Webinar_2020Sept16_SomeRDMBestPractices.pdf)  
+[Digital Research Alliance of Canada - Building Documentation and Metadata](https://alliancecan.ca/sites/default/files/2022-05/Portage_Webinar_2020Sept29_BeginningWithTheEndInMind.pdf)
