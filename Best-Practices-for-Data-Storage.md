@@ -4,7 +4,7 @@ In other words, this data cannot be regenerated without repeating the initial ex
 &nbsp;  
 **This - and ONLY this data - will be backed up following our [backup policy](https://github.com/neurobioinfo/Neuro_Bioinfo_Core.Nextcloud/wiki/Policy:-Redundant-Backups).**  
 &nbsp;  
-NOTE: this platform is not intended to support the very large amounts of fundamental imaging (human MRI/PET) that PIs currently store on the Neuro BIC server.  
+NOTE: this platform is not intended to support the very large amounts of fundamental imaging (human MRI/PET) that Neuro PIs currently store on the BIC server.  
 &nbsp;  
 If you wish this data to be backed up, its parent directory **must** be named "raw.data" (lowercase), found within your group's main data folder, i.e. the one named [PIname]Lab, with a folder-and-arrow icon 
 (<img src="https://github.com/neurobioinfo/Neuro_Bioinfo_Core.Nextcloud/assets/35270039/6f51436c-75b1-49f0-9aae-25e02a51a69e" width=25>).  
