@@ -1,11 +1,12 @@
 # Welcome to the Neuro_Bioinfo_Core Nextcloud Server Wiki!
 
 ## Neuro_Bioinfo_Core data storage platform
-As part of the NeuroVIP project, the Neuro Bioinfo Core group is offering a platform for all Neuro PIs who wish to store their sequencing data.  
+As part of the NeuroVIP project, the Neuro Bioinfo Core group is offering a platform for all Neuro PIs who wish to store their data.  
 &nbsp;  
 This storage platform is intended for:
 * Long-term storage of large amounts of data, especially raw data
 * Files which are accessed only infrequently
+* All types of data, excluding the large amounts of MRI/PET that is already stored on the Neuro BIC server
 
 ## Front end: Nextcloud server
 We have mounted a Nextcloud server as the portal for Neuro PIs to manage their data. Nextcloud is an open-source data sharing platform similar to Dropbox.
