@@ -6,6 +6,8 @@ As part of the NeuroVIP project, the Neuro Bioinfo Core group is offering a plat
 This storage platform is intended for:
 * Long-term storage of large amounts of data, especially raw data
 * Files which are accessed only infrequently
+* MNI groups with storage needs greater than the default offered by the DRAC, but who do not wish to write yearly computing grants to secure it.
+* MNI groups who would prefer a more intuitive graphical way to manage their raw data, backed by experienced in-house informatics support.
 * All types of data, **excluding the fundamental MRI/PET imaging that is routinely stored on the Neuro BIC server**
 
 ## Front end: Nextcloud server
